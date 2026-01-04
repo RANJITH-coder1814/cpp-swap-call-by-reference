@@ -1,5 +1,4 @@
 # cpp-swap-call-by-reference
-C++ 
 # C++ Swap Using Call by Reference
 
 This repository contains a simple C++ program that demonstrates swapping two variables using **call by reference** in C++.
